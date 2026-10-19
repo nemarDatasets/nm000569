@@ -1,0 +1,119 @@
+_dataset:
+  class: Yagan2023
+  code: Yagan2023
+  doi: 10.1016/j.dsp.2023.103950
+  interval:
+  - -0.2
+  - 1.0
+  n_subjects: 18
+  paradigm: p300
+acquisition:
+  channel_types:
+    eeg: 32
+  hardware: BrainProducts actiCHamp
+  line_freq: 50.0
+  montage: 10-20
+  sampling_rate: 1000.0
+  sensors:
+  - FC5
+  - FC3
+  - FC1
+  - C5
+  - C3
+  - C1
+  - Cz
+  - CP5
+  - CP3
+  - CP1
+  - CPz
+  - P1
+  - PO7
+  - PO3
+  - O1
+  - FC2
+  - FC4
+  - FC6
+  - C2
+  - C4
+  - C6
+  - CP2
+  - CP4
+  - CP6
+  - Pz
+  - P2
+  - POz
+  - PO4
+  - PO8
+  - Oz
+  - O2
+  - Fz
+bci_application:
+  applications:
+  - communication
+  environment: laboratory
+cross_validation:
+  evaluation_type:
+  - within_session
+data_structure:
+  n_trials: 160 characters per subject (10 blocks x 16 characters, with documented exceptions for s5b6, s9b4, s17b10)
+  trials_context: Each character involves repeated intensifications of all 13 rows/columns; 2 of the 13 intensifications per
+    sequence contain the target character.
+documentation:
+  country: TR
+  data_url: https://doi.org/10.17632/vyczny2r4w.1
+  doi: 10.1016/j.dsp.2023.103950
+  institution: Sabanci University
+  investigators:
+  - Mehmet Yağan
+  - Serkan Musellim
+  - Suayb S. Arslan
+  - Tuna Çakar
+  - Nihan Alp
+  - Huseyin Ozkan
+  keywords:
+  - P300
+  - ERP
+  - BCI
+  - speller
+  - row-column paradigm
+  license: CC-BY-4.0
+  publication_year: 2023
+  repository: Mendeley Data
+  senior_author: Huseyin Ozkan
+experiment:
+  class_labels:
+  - Target
+  - NonTarget
+  events:
+    NonTarget: 1
+    Target: 2
+  feedback_type: none
+  instructions: Subjects focused on a target character in a 5x8 grid while rows and columns were intensified in random order
+    (copy-spelling, 160 characters in 10 blocks).
+  mode: offline
+  n_classes: 2
+  paradigm: p300
+  primary_modality: visual
+  stimulus_modalities:
+  - visual
+  stimulus_type: row-column speller
+  synchronicity: synchronous
+file_format: brainvision
+paradigm_specific:
+  detected_paradigm: p300
+  n_targets: 160
+participants:
+  health_status: healthy
+  n_subjects: 18
+  species: homo sapiens
+preprocessing:
+  data_state: raw
+runs_per_session: 10
+sessions_per_subject: 1
+tags:
+  modality:
+  - visual
+  pathology:
+  - healthy
+  type:
+  - erp

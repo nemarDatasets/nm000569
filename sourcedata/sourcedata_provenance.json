@@ -1,0 +1,30 @@
+{
+ "dataset": "pending-upload",
+ "moabb_class": "Yagan2023",
+ "moabb_version_used": "v1.7.1-115-ged1aacdb",
+ "retrieved": "2026-10-19",
+ "retrieved_by": "repository API listing https://data.mendeley.com/public-api/datasets/vyczny2r4w/files?folder_id=root&version=1 + moabb.datasets.Yagan2023.data_path() cache; checksums verified",
+ "upstream_cache_root": "/voyager/ceph/groups/sdp190/bpinto/moabb-nemar/w42ten/mne_data/Yagan2023/MNE-yagan2023-data",
+ "upstream_repository": "Mendeley Data vyczny2r4w v1",
+ "license": "CC-BY-4.0",
+ "doi": "10.1016/j.dsp.2023.103950",
+ "naming": "upstream_filenames_restored",
+ "n_files": 2,
+ "total_bytes": 5132454409,
+ "files": [
+  {
+   "file": "dataset.zip",
+   "bytes": 5132416115,
+   "sha256": "b565ca5c7651cf049b0a43510b0baeb6dd42e5148dd8f82b2ebfe8736c8ebd8f",
+   "url": "https://data.mendeley.com/public-files/datasets/vyczny2r4w/files/d44782d1-9e3c-4cea-a556-2011fd9ab645/file_downloaded",
+   "mendeley_file_id": "d44782d1-9e3c-4cea-a556-2011fd9ab645"
+  },
+  {
+   "file": "README.pdf",
+   "bytes": 38294,
+   "sha256": "29fc2f92a50841dc828cde3f8f1e17a65f41f1af4d0745366f8b96ba468eafc6",
+   "url": "https://data.mendeley.com/public-files/datasets/vyczny2r4w/files/c25f4b81-8343-4b12-b880-d1aa776e63b4/file_downloaded",
+   "mendeley_file_id": "c25f4b81-8343-4b12-b880-d1aa776e63b4"
+  }
+ ]
+}
