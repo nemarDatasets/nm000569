@@ -1,0 +1,98 @@
+{
+  "version": "2.0",
+  "pipeline_stage": "validated",
+  "authors": {
+    "Mehmet Yağan": {},
+    "Serkan Musellim": {},
+    "Suayb S. Arslan": {},
+    "Tuna Çakar": {},
+    "Nihan Alp": {},
+    "Huseyin Ozkan": {
+      "orcid": "0000-0002-5539-9085"
+    }
+  },
+  "related_identifiers": [
+    {
+      "identifier": "10.1016/j.dsp.2023.103950",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "10.17632/vyczny2r4w.1",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/nm000569",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/nm000569",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "10.21105/joss.01896",
+      "identifier_type": "DOI",
+      "relation_type": "References"
+    },
+    {
+      "identifier": "10.1038/s41597-019-0104-8",
+      "identifier_type": "DOI",
+      "relation_type": "References"
+    }
+  ],
+  "title": "P300 row-column speller benchmark on a 5x8 character grid: 32-channel EEG of 18 healthy subjects, 160 characters each (Yağan et al. 2023; Mendeley Data vyczny2r4w)",
+  "license": "CC-BY-4.0",
+  "dataset_type": "derivative",
+  "resource_type_general": "Dataset",
+  "modalities": [
+    "eeg"
+  ],
+  "resource_type_specific": "EEG Dataset",
+  "sizes": [
+    "8.94 GB (182 files)"
+  ],
+  "formats": [
+    ".edf",
+    ".json",
+    ".pdf",
+    ".tsv",
+    ".yaml",
+    ".zip"
+  ],
+  "description": "A 32-channel EEG benchmark dataset for P300 event-related potential brain-computer interface research, recorded from 18 healthy participants using a 5x8 character row-column speller. Each participant copy-spelled 160 characters across 10 blocks (16 characters per block, with documented exceptions in blocks s5b6, s9b4 and s17b10) while rows and columns were intensified in random order. The data are provided in BIDS format with HED event annotations, converted via MOABB for benchmarking P300 speller decoding.",
+  "methods_description": "EEG was recorded with a BrainProducts actiCHamp amplifier at 1000 Hz from 32 channels placed according to the 10-20 system. Participants focused on a target character in a 5x8 grid while rows and columns were intensified in random order (offline copy-spelling, 10 runs of 16 characters, no feedback). Events were labeled Target and NonTarget, and the data are raw with no preprocessing applied.",
+  "keywords": [
+    {
+      "term": "EEG"
+    },
+    {
+      "term": "P300"
+    },
+    {
+      "term": "ERP"
+    },
+    {
+      "term": "BCI"
+    },
+    {
+      "term": "Event-Related Potentials, P300",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D018913"
+    },
+    {
+      "term": "Brain-Computer Interfaces",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D062207"
+    },
+    {
+      "term": "speller"
+    },
+    {
+      "term": "row-column paradigm"
+    }
+  ],
+  "source_hash": "c74afa0182087f449954749efcd1869ba064983093a756cd418578bc6d2f3da4"
+}
