@@ -1,41 +1,44 @@
 {
-  "Name": "P300 row-column speller benchmark on a 5x8 character grid: 32-channel EEG of 18 healthy subjects, 160 characters each (Yağan et al. 2023; Mendeley Data vyczny2r4w)",
-  "BIDSVersion": "1.9.0",
-  "HEDVersion": "8.4.0",
-  "DatasetType": "derivative",
-  "License": "CC-BY-4.0",
-  "Authors": [
-    "Mehmet Yağan",
-    "Serkan Musellim",
-    "Suayb S. Arslan",
-    "Tuna Çakar",
-    "Nihan Alp",
-    "Huseyin Ozkan"
-  ],
-  "ReferencesAndLinks": [
-    "https://doi.org/10.17632/vyczny2r4w.1"
-  ],
-  "Keywords": [
-    "P300",
-    "ERP",
-    "BCI",
-    "speller",
-    "row-column paradigm"
-  ],
-  "DatasetDOI": "doi:10.1016/j.dsp.2023.103950",
-  "GeneratedBy": [
-    {
-      "CodeURL": "https://github.com/NeuroTechX/moabb",
-      "Name": "moabb",
-      "Description": "Mother of All BCI Benchmarks",
-      "Version": "1.8.0"
-    }
-  ],
-  "SourceDatasets": [
-    {
-      "DOI": "10.1016/j.dsp.2023.103950",
-      "URL": "https://doi.org/10.17632/vyczny2r4w.1"
-    }
-  ],
-  "PublicationYear": 2023
+    "Name": "P300 row-column speller benchmark on a 5x8 character grid: 32-channel EEG of 18 healthy subjects, 160 characters each (Yağan et al. 2023; Mendeley Data vyczny2r4w)",
+    "BIDSVersion": "1.9.0",
+    "HEDVersion": "8.4.0",
+    "DatasetType": "derivative",
+    "License": "CC-BY-4.0",
+    "Authors": [
+        "Mehmet Yağan",
+        "Serkan Musellim",
+        "Suayb S. Arslan",
+        "Tuna Çakar",
+        "Nihan Alp",
+        "Huseyin Ozkan"
+    ],
+    "ReferencesAndLinks": [
+        "https://doi.org/10.17632/vyczny2r4w.1"
+    ],
+    "Keywords": [
+        "P300",
+        "ERP",
+        "BCI",
+        "speller",
+        "row-column paradigm"
+    ],
+    "DatasetDOI": "doi:10.1016/j.dsp.2023.103950",
+    "GeneratedBy": [
+        {
+            "CodeURL": "https://github.com/NeuroTechX/moabb",
+            "Name": "moabb",
+            "Description": "Mother of All BCI Benchmarks",
+            "Version": "1.8.0"
+        }
+    ],
+    "SourceDatasets": [
+        {
+            "DOI": "10.1016/j.dsp.2023.103950",
+            "URL": "https://doi.org/10.17632/vyczny2r4w.1"
+        }
+    ],
+    "PublicationYear": 2023,
+    "EthicsApprovals": [
+        "Human-subject EEG recordings were collected at Sabancı University (Faculty of Engineering and Natural Sciences) with informed consent from all 18 healthy adult volunteers, as reported in Yağan et al. (2023, Digital Signal Processing, DOI 10.1016/j.dsp.2023.103950) and publicly released under CC-BY-4.0 on Mendeley Data (DOI 10.17632/vyczny2r4w.1). No new human-subject data were collected for this BIDS reorganization."
+    ]
 }

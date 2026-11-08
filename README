@@ -104,6 +104,10 @@ Documentation
   Publication year: 2023
   Keywords: P300, ERP, BCI, speller, row-column paradigm
 
+Ethics
+------
+  Human-subject EEG recordings were collected at Sabancı University (Faculty of Engineering and Natural Sciences) with informed consent from all 18 healthy adult volunteers, as reported in Yağan et al. (2023, Digital Signal Processing, DOI 10.1016/j.dsp.2023.103950) and publicly released under CC-BY-4.0 on Mendeley Data (DOI 10.17632/vyczny2r4w.1). No new human-subject data were collected for this BIDS reorganization.
+
 References
 ----------
 M. Yağan, S. Musellim, S. S. Arslan, T. Çakar, N. Alp, and H. Ozkan, "A new benchmark dataset for P300 ERP-based BCI applications," Digital Signal Processing, vol. 135, p. 103950, 2023. DOI: 10.1016/j.dsp.2023.103950
