@@ -1,6 +1,11 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
+  "title": "P300 row-column speller benchmark on a 5x8 character grid: 32-channel EEG of 18 healthy subjects, 160 characters each (Yağan et al. 2023; Mendeley Data vyczny2r4w)",
+  "description": "A benchmark P300 event-related potential dataset for brain-computer interface research, recorded with a row-column speller on a 5x8 character grid. Thirty-two-channel EEG was collected from 18 healthy participants who each copy-spelled 160 characters across 10 blocks of 16 characters (with documented exceptions for blocks s5b6, s9b4, and s17b10). The data are raw and unpreprocessed. This BIDS version was reorganized with MOABB from the original Mendeley Data release.",
+  "methods_description": "EEG was recorded at 1000 Hz from 32 channels in the 10-20 montage with a BrainProducts actiCHamp amplifier. Participants focused on target characters in a 5x8 grid while rows and columns were intensified in random order. Each session had 10 runs, with 160 characters per subject. Data are raw and unpreprocessed.",
+  "license": "CC-BY-4.0",
+  "dataset_type": "derivative",
   "authors": {
     "Mehmet Yağan": {},
     "Serkan Musellim": {},
@@ -11,6 +16,29 @@
       "orcid": "0000-0002-5539-9085"
     }
   },
+  "keywords": [
+    {
+      "term": "EEG"
+    },
+    {
+      "term": "P300"
+    },
+    {
+      "term": "event-related potentials"
+    },
+    {
+      "term": "Brain-Computer Interfaces",
+      "subject_scheme": "MeSH",
+      "scheme_uri": "https://id.nlm.nih.gov/mesh/",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D062207"
+    },
+    {
+      "term": "row-column speller"
+    },
+    {
+      "term": "visual stimulation"
+    }
+  ],
   "related_identifiers": [
     {
       "identifier": "10.1016/j.dsp.2023.103950",
@@ -43,14 +71,11 @@
       "relation_type": "References"
     }
   ],
-  "title": "P300 row-column speller benchmark on a 5x8 character grid: 32-channel EEG of 18 healthy subjects, 160 characters each (Yağan et al. 2023; Mendeley Data vyczny2r4w)",
-  "license": "CC-BY-4.0",
-  "dataset_type": "derivative",
   "resource_type_general": "Dataset",
+  "resource_type_specific": "EEG Dataset",
   "modalities": [
     "eeg"
   ],
-  "resource_type_specific": "EEG Dataset",
   "sizes": [
     "8.94 GB (182 files)"
   ],
@@ -60,39 +85,8 @@
     ".pdf",
     ".tsv",
     ".yaml",
+    ".yml",
     ".zip"
   ],
-  "description": "A 32-channel EEG benchmark dataset for P300 event-related potential brain-computer interface research, recorded from 18 healthy participants using a 5x8 character row-column speller. Each participant copy-spelled 160 characters across 10 blocks (16 characters per block, with documented exceptions in blocks s5b6, s9b4 and s17b10) while rows and columns were intensified in random order. The data are provided in BIDS format with HED event annotations, converted via MOABB for benchmarking P300 speller decoding.",
-  "methods_description": "EEG was recorded with a BrainProducts actiCHamp amplifier at 1000 Hz from 32 channels placed according to the 10-20 system. Participants focused on a target character in a 5x8 grid while rows and columns were intensified in random order (offline copy-spelling, 10 runs of 16 characters, no feedback). Events were labeled Target and NonTarget, and the data are raw with no preprocessing applied.",
-  "keywords": [
-    {
-      "term": "EEG"
-    },
-    {
-      "term": "P300"
-    },
-    {
-      "term": "ERP"
-    },
-    {
-      "term": "BCI"
-    },
-    {
-      "term": "Event-Related Potentials, P300",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D018913"
-    },
-    {
-      "term": "Brain-Computer Interfaces",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D062207"
-    },
-    {
-      "term": "speller"
-    },
-    {
-      "term": "row-column paradigm"
-    }
-  ],
-  "source_hash": "c74afa0182087f449954749efcd1869ba064983093a756cd418578bc6d2f3da4"
+  "source_hash": "a47121429987eb84e9c37e06567b0ac35b707003e1b9058b1dcd8258885499b4"
 }
