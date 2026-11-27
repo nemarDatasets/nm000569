@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "P300 row-column speller benchmark on a 5x8 character grid: 32-channel EEG of 18 healthy subjects, 160 characters each (Yağan et al. 2023; Mendeley Data vyczny2r4w)",
-  "description": "A BIDS-formatted reorganization of a benchmark P300 row-column speller dataset. It contains 32-channel EEG from 18 healthy participants who copy-spelled 160 characters each on a 5x8 character grid. Rows and columns were intensified in random order, yielding target and non-target visual events. The data support evaluation of P300-based brain-computer interface communication systems.",
-  "methods_description": "EEG was recorded with a BrainProducts actiCHamp amplifier at 1000 Hz from 32 channels in a 10-20 montage. Each participant completed one session of 10 blocks, copy-spelling 160 characters in total. Rows and columns of a 5x8 grid were intensified in random order. Events were annotated as Target or NonTarget using HED 8.4.0. The data are raw and no preprocessing was applied.",
+  "description": "A BIDS-formatted reorganization of a benchmark P300 event-related potential dataset recorded with a row-column speller on a 5x8 character grid. It contains 32-channel EEG sampled at 1000 Hz from 18 healthy volunteers, each copy-spelling 160 characters across 10 blocks. Target and non-target intensification events are annotated with HED tags, supporting benchmarking of P300-based brain-computer interface (BCI) classifiers.",
+  "methods_description": "EEG was recorded with a BrainProducts actiCHamp amplifier using 32 channels at 1000 Hz (10-20 montage, 50 Hz line frequency). Participants focused on a target character in a 5x8 grid while rows and columns were intensified in random order, copy-spelling 160 characters in 10 blocks per session. Data are raw with no preprocessing applied.",
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -84,5 +84,5 @@
     ".yml",
     ".zip"
   ],
-  "source_hash": "c00c8f8742948e4f8d7a2e73cb6cd25c895f65721f7f77fb0bd7a94b871f4b5a"
+  "source_hash": "7295271f2fcb570f8b297be260060cbb56979a62d9baf65ace771d5f16afab37"
 }
