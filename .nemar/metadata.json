@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "P300 row-column speller benchmark on a 5x8 character grid: 32-channel EEG of 18 healthy subjects, 160 characters each (Yağan et al. 2023; Mendeley Data vyczny2r4w)",
-  "description": "A BIDS-formatted reorganization of a benchmark P300 event-related potential dataset recorded with a row-column speller on a 5x8 character grid. It contains 32-channel EEG sampled at 1000 Hz from 18 healthy volunteers, each copy-spelling 160 characters across 10 blocks. Target and non-target intensification events are annotated with HED tags, supporting benchmarking of P300-based brain-computer interface (BCI) classifiers.",
-  "methods_description": "EEG was recorded with a BrainProducts actiCHamp amplifier using 32 channels at 1000 Hz (10-20 montage, 50 Hz line frequency). Participants focused on a target character in a 5x8 grid while rows and columns were intensified in random order, copy-spelling 160 characters in 10 blocks per session. Data are raw with no preprocessing applied.",
+  "description": "A BIDS-formatted release of a P300 row-column speller benchmark in which 18 healthy adults copy-spelled 160 characters each on a 5x8 character grid while 32-channel EEG was recorded at 1000 Hz. Rows and columns were intensified in random order, yielding target and non-target events suitable for ERP analysis and P300-based brain-computer interface benchmarking. The data were originally collected at Sabanci University and reorganized into BIDS via MOABB.",
+  "methods_description": "EEG was recorded with a BrainProducts actiCHamp amplifier using 32 channels in a 10-20 montage at 1000 Hz. Participants attended to a target character in a 5x8 grid while rows and columns were intensified in random order, spelling 160 characters across 10 blocks. Events were annotated as Target or NonTarget, and the data are raw with no preprocessing applied.",
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -40,7 +40,7 @@
     {
       "identifier": "10.1016/j.dsp.2023.103950",
       "identifier_type": "DOI",
-      "relation_type": "IsDerivedFrom"
+      "relation_type": "IsDescribedBy"
     },
     {
       "identifier": "10.17632/vyczny2r4w.1",
@@ -84,5 +84,5 @@
     ".yml",
     ".zip"
   ],
-  "source_hash": "7295271f2fcb570f8b297be260060cbb56979a62d9baf65ace771d5f16afab37"
+  "source_hash": "27059be3ddcede395380c243b3ecf246b0f7c069aaf3527937bdb5354ff33ddd"
 }
