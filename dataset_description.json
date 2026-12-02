@@ -1,5 +1,5 @@
 {
-  "Version": "1.0.0",
+  "Version": "1.0.1",
   "Name": "P300 row-column speller benchmark on a 5x8 character grid: 32-channel EEG of 18 healthy subjects, 160 characters each (Yağan et al. 2023; Mendeley Data vyczny2r4w)",
   "BIDSVersion": "1.9.0",
   "HEDVersion": "8.4.0",
@@ -35,7 +35,7 @@
   "SourceDatasets": [
     {
       "URL": "https://data.mendeley.com/datasets/vyczny2r4w/1",
-      "DOI": "doi:10.17632/vyczny2r4w.1"
+      "DOI": "10.17632/vyczny2r4w.1"
     }
   ],
   "PublicationYear": 2023,
