@@ -30,7 +30,6 @@
         "Description": "Body height of the participant",
         "Units": "m"
     },
-    "Description": "Participant demographics (healthy).",
     "group": {
         "Description": "Group the participant belonged to (e.g., healthy, patients)"
     },

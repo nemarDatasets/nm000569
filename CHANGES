@@ -1,3 +1,6 @@
+1.0.2 2026-12-20
+  - Align Name verbatim with Mendeley Data source title, remove unreferenced Description key from participants.json, scrub day-level acq_time in *_scans.tsv to n/a, and replace stub derivatives/neuralreport/ with real header-measured QC report.
+
 1.0.1 2026-12-02
   - Enrichment: README H1 title inserted.
   - Enrichment: SourceDatasets DOI bare.

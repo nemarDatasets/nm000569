@@ -1,15 +1,15 @@
 {
-  "Version": "1.0.1",
-  "Name": "P300 row-column speller benchmark on a 5x8 character grid: 32-channel EEG of 18 healthy subjects, 160 characters each (Ya\u011fan et al. 2023; Mendeley Data vyczny2r4w)",
+  "Version": "1.0.2",
+  "Name": "A New Benchmark Dataset Towards Ubiquitous P300 ERP-based BCI Applications",
   "BIDSVersion": "1.9.0",
   "HEDVersion": "8.4.0",
   "DatasetType": "derivative",
   "License": "CC-BY-4.0",
   "Authors": [
-    "Mehmet Ya\u011fan",
+    "Mehmet Yağan",
     "Serkan Musellim",
     "Suayb S. Arslan",
-    "Tuna \u00c7akar",
+    "Tuna Çakar",
     "Nihan Alp",
     "Huseyin Ozkan"
   ],
@@ -41,6 +41,6 @@
   ],
   "PublicationYear": 2023,
   "EthicsApprovals": [
-    "Human-subject EEG recordings were collected at Sabanc\u0131 University (Faculty of Engineering and Natural Sciences) with informed consent from all 18 healthy adult volunteers, as reported in Ya\u011fan et al. (2023, Digital Signal Processing, DOI 10.1016/j.dsp.2023.103950) and publicly released under CC-BY-4.0 on Mendeley Data (DOI 10.17632/vyczny2r4w.1). No new human-subject data were collected for this BIDS reorganization."
+    "Human-subject EEG recordings were collected at Sabancı University (Faculty of Engineering and Natural Sciences) with informed consent from all 18 healthy adult volunteers, as reported in Yağan et al. (2023, Digital Signal Processing, DOI 10.1016/j.dsp.2023.103950) and publicly released under CC-BY-4.0 on Mendeley Data (DOI 10.17632/vyczny2r4w.1). No new human-subject data were collected for this BIDS reorganization."
   ]
 }
