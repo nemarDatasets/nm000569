@@ -1,7 +1,10 @@
-1.0.2 2026-12-20
+1.0.3	2026-12-20
+  - Unpacked sourcedata/dataset/ BrainVision files in place, removing the outer dataset.zip wrapper and duplicate companionless header s5b7(1).vhdr; scrubbed recording timestamps and overflow log text from sourcedata headers/markers; renamed sourcedata/sourcedata_provenance.json to sourcedata/manifest.json with a placeholder cache path; corrected README and code/Yagan2023.metadata.yaml recording format to EDF; reconciled DatasetType to raw; stated CC-BY-4.0 with the official LICENSE; removed broken and duplicate README prose; and documented the complete directory layout and recording parameters (18 subjects, 18 sessions, 180 EDF recordings, 32 channels, 1000 Hz).
+
+1.0.2	2026-12-20
   - Align Name verbatim with Mendeley Data source title, remove unreferenced Description key from participants.json, scrub day-level acq_time in *_scans.tsv to n/a, and replace stub derivatives/neuralreport/ with real header-measured QC report.
 
-1.0.1 2026-12-02
+1.0.1	2026-12-02
   - Enrichment: README H1 title inserted.
   - Enrichment: SourceDatasets DOI bare.
   - Enrichment: README licence/ethics status.

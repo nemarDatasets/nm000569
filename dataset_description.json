@@ -1,9 +1,9 @@
 {
-  "Version": "1.0.2",
+  "Version": "1.0.3",
   "Name": "A New Benchmark Dataset Towards Ubiquitous P300 ERP-based BCI Applications",
   "BIDSVersion": "1.9.0",
   "HEDVersion": "8.4.0",
-  "DatasetType": "derivative",
+  "DatasetType": "raw",
   "License": "CC-BY-4.0",
   "Authors": [
     "Mehmet Yağan",

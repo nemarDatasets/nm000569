@@ -98,7 +98,7 @@ experiment:
   - visual
   stimulus_type: row-column speller
   synchronicity: synchronous
-file_format: brainvision
+file_format: edf
 paradigm_specific:
   detected_paradigm: p300
   n_targets: 160
