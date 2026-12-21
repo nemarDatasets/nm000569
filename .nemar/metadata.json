@@ -2,10 +2,10 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "A New Benchmark Dataset Towards Ubiquitous P300 ERP-based BCI Applications",
-  "description": "A BIDS-formatted reorganization of a benchmark P300 event-related potential dataset for brain-computer interface research. It contains 32-channel EEG recorded at 1000 Hz from 18 healthy volunteers performing a row-column speller task on a 5x8 character grid, with 160 copy-spelling characters per subject across 10 blocks. Target and non-target intensification events are annotated with HED tags.",
-  "methods_description": "EEG was recorded with a BrainProducts actiCHamp amplifier using 32 channels at a 1000 Hz sampling rate. Participants focused on a target character in a 5x8 grid while rows and columns were intensified in random order (copy-spelling, 10 blocks of 16 characters). Recordings were made at Sabanci University in a laboratory setting without online feedback.",
+  "description": "This dataset contains 32-channel EEG recordings from 18 healthy adults performing a visual, offline row-column P300 speller copy-spelling task on a 5x8 character grid. Each subject completed 10 runs (160 characters), with Target and NonTarget events annotated using HED. It is a BIDS reorganization of the original Mendeley Data release and serves as a benchmark for P300 ERP-based brain-computer interface research.",
+  "methods_description": "EEG was recorded at 1000 Hz with a BrainProducts actiCHamp amplifier using 32 channels placed according to the 10-20 system. Subjects attended to target characters in a 5x8 grid while rows and columns were intensified in random order, with no online feedback. Recordings were converted from BrainVision to unfiltered EDF files for BIDS.",
   "license": "CC-BY-4.0",
-  "dataset_type": "derivative",
+  "dataset_type": "raw",
   "authors": {
     "Mehmet Yağan": {},
     "Serkan Musellim": {},
@@ -33,7 +33,7 @@
       "value_uri": "http://id.nlm.nih.gov/mesh/D062207"
     },
     {
-      "term": "speller"
+      "term": "P300 speller"
     },
     {
       "term": "row-column paradigm"
@@ -77,17 +77,19 @@
     "eeg"
   ],
   "sizes": [
-    "8.94 GB (182 files)"
+    "17.21 GB (362 files)"
   ],
   "formats": [
     ".edf",
+    ".eeg",
     ".html",
     ".json",
     ".md",
     ".tsv",
+    ".vhdr",
+    ".vmrk",
     ".yaml",
-    ".yml",
-    ".zip"
+    ".yml"
   ],
-  "source_hash": "bcca79028df77a8707490679c59cac6b3a56b6122a7dd0222693c7e8c9a9754a"
+  "source_hash": "ce28579317aa7294b7357cf17484050267f1a7c2ba360c60e740ad73847447ee"
 }
