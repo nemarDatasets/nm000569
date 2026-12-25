@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "A New Benchmark Dataset Towards Ubiquitous P300 ERP-based BCI Applications",
-  "description": "A BIDS conversion of a benchmark EEG dataset for P300 event-related potential brain-computer interfaces (Yağan et al., 2023; originally deposited on Mendeley Data by 'mehmet yagan', 2022). It contains 180 recordings from 18 participants performing a visual P300 speller task, with ten blocks per participant. Participants copy-spelled characters on a 5 × 8 matrix using a row-column paradigm, with target and non-target flashes annotated with HED tags.",
-  "methods_description": "32 EEG channels were recorded at 1000 Hz with a Brain Products amplifier, referenced to FCz. Participants copy-spelled characters on a 5 × 8 matrix. Each flash intensified a row or column, and events were labelled Target or NonTarget. Each participant completed one session of ten blocks.",
+  "description": "A BIDS-formatted benchmark dataset of 180 raw EEG recordings from 18 participants performing a visual P300 speller task using a row-column paradigm on a 5 × 8 character matrix. EEG was recorded from 32 channels at 1000 Hz, with ten blocks per participant. The dataset is intended to support the development and benchmarking of ubiquitous P300 ERP-based brain-computer interface applications.",
+  "methods_description": "32-channel EEG was recorded at 1000 Hz with a Brain Products amplifier and FCz as reference. Participants performed copy spelling on a 5 × 8 matrix in which each flash intensified a row or column. Events were labelled Target or NonTarget and annotated with HED. Each participant completed one session of ten blocks.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -17,16 +17,16 @@
       "term": "P300"
     },
     {
-      "term": "Event-related potentials"
+      "term": "event-related potentials"
     },
     {
-      "term": "Brain-computer interface"
+      "term": "brain-computer interface"
     },
     {
       "term": "P300 speller"
     },
     {
-      "term": "Row-column paradigm"
+      "term": "row-column paradigm"
     }
   ],
   "related_identifiers": [
@@ -68,5 +68,5 @@
     ".yaml",
     ".yml"
   ],
-  "source_hash": "ae1f81faf4c9eba8969f4a4e22dc1098b5aad8200ddd7b9549096c1775f95c1d"
+  "source_hash": "6ec6092fb23070b79282d9c9af3e7bc1569d5fa6b049a2ff8534fd9cf1623789"
 }
