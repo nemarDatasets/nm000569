@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "A New Benchmark Dataset Towards Ubiquitous P300 ERP-based BCI Applications",
-  "description": "A benchmark EEG dataset for P300 event-related potential (ERP) brain-computer interface research. Thirty-two-channel EEG was recorded at 1000 Hz from 18 healthy adults performing an offline, row-column copy-spelling task on a 5x8 character grid. Each participant completed 10 runs of 160 characters in total, with Target and NonTarget intensification events annotated with HED. The data are provided in BIDS format.",
-  "methods_description": "EEG was recorded with a BrainProducts actiCHamp amplifier using 32 channels (10-20 montage) at 1000 Hz. Participants attended to a target character in a 5x8 grid while rows and columns were intensified in random order, with no online feedback. The raw, unfiltered BrainVision recordings were converted to EDF.",
+  "description": "A BIDS conversion of a benchmark EEG dataset for P300 event-related potential brain-computer interfaces (Yağan et al., 2023; originally deposited on Mendeley Data by 'mehmet yagan', 2022). It contains 180 recordings from 18 participants performing a visual P300 speller task, with ten blocks per participant. Participants copy-spelled characters on a 5 × 8 matrix using a row-column paradigm, with target and non-target flashes annotated with HED tags.",
+  "methods_description": "32 EEG channels were recorded at 1000 Hz with a Brain Products amplifier, referenced to FCz. Participants copy-spelled characters on a 5 × 8 matrix. Each flash intensified a row or column, and events were labelled Target or NonTarget. Each participant completed one session of ten blocks.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -14,7 +14,8 @@
     "Nihan Alp": {},
     "Huseyin Ozkan": {
       "orcid": "0000-0002-5539-9085"
-    }
+    },
+    "mehmet yagan": {}
   },
   "keywords": [
     {
@@ -24,16 +25,16 @@
       "term": "P300"
     },
     {
-      "term": "event-related potentials"
+      "term": "Event-related potentials"
     },
     {
-      "term": "brain-computer interface"
+      "term": "Brain-computer interface"
     },
     {
       "term": "P300 speller"
     },
     {
-      "term": "row-column paradigm"
+      "term": "Row-column paradigm"
     }
   ],
   "related_identifiers": [
@@ -56,16 +57,6 @@
       "identifier": "https://nemar.org/dataset/nm000569",
       "identifier_type": "URL",
       "relation_type": "IsDescribedBy"
-    },
-    {
-      "identifier": "10.21105/joss.01896",
-      "identifier_type": "DOI",
-      "relation_type": "References"
-    },
-    {
-      "identifier": "10.1038/s41597-019-0104-8",
-      "identifier_type": "DOI",
-      "relation_type": "References"
     }
   ],
   "resource_type_general": "Dataset",
@@ -85,5 +76,5 @@
     ".yaml",
     ".yml"
   ],
-  "source_hash": "673465db65d9e4f8b87ee607dfd22eea778ec87489fa12169404cc7c0bed0417"
+  "source_hash": "ae1f81faf4c9eba8969f4a4e22dc1098b5aad8200ddd7b9549096c1775f95c1d"
 }
