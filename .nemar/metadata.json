@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "A New Benchmark Dataset Towards Ubiquitous P300 ERP-based BCI Applications",
-  "description": "This dataset contains 32-channel EEG recordings from 18 healthy adults performing a visual, offline row-column P300 speller copy-spelling task on a 5x8 character grid. Each subject completed 10 runs (160 characters), with Target and NonTarget events annotated using HED. It is a BIDS reorganization of the original Mendeley Data release and serves as a benchmark for P300 ERP-based brain-computer interface research.",
-  "methods_description": "EEG was recorded at 1000 Hz with a BrainProducts actiCHamp amplifier using 32 channels placed according to the 10-20 system. Subjects attended to target characters in a 5x8 grid while rows and columns were intensified in random order, with no online feedback. Recordings were converted from BrainVision to unfiltered EDF files for BIDS.",
+  "description": "A benchmark P300 speller EEG dataset recorded from 18 healthy adult volunteers using a row-column paradigm on a 5x8 character grid. Each participant completed 10 blocks of copy-spelling (160 characters) while 32-channel EEG was recorded at 1000 Hz, with Target and NonTarget events annotated using HED. The dataset supports development and benchmarking of ERP-based brain-computer interface (BCI) classification methods.",
+  "methods_description": "32-channel EEG was recorded with a BrainProducts actiCHamp amplifier at 1000 Hz (10-20 montage, 50 Hz line frequency). Participants performed an offline visual P300 speller copy-spelling task in which rows and columns of a 5x8 grid were intensified in random order, with no online feedback. Data were organized in 10 runs per subject and converted from BrainVision to EDF in BIDS without filtering.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -27,10 +27,7 @@
       "term": "event-related potentials"
     },
     {
-      "term": "Brain-Computer Interfaces",
-      "subject_scheme": "MeSH",
-      "scheme_uri": "https://id.nlm.nih.gov/mesh/",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D062207"
+      "term": "brain-computer interface"
     },
     {
       "term": "P300 speller"
@@ -77,19 +74,16 @@
     "eeg"
   ],
   "sizes": [
-    "17.21 GB (362 files)"
+    "8.94 GB (182 files)"
   ],
   "formats": [
     ".edf",
-    ".eeg",
     ".html",
     ".json",
     ".md",
     ".tsv",
-    ".vhdr",
-    ".vmrk",
     ".yaml",
     ".yml"
   ],
-  "source_hash": "ce28579317aa7294b7357cf17484050267f1a7c2ba360c60e740ad73847447ee"
+  "source_hash": "b898440cbfa53d8f48f5d6237296c4dd55715138bea2ef1fe692c1385aeac6d9"
 }
