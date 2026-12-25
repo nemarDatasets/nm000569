@@ -1,3 +1,6 @@
+1.0.4	2026-12-25
+	- Removed README descriptions of the deleted sourcedata/ tree; omitted the composed EthicsApprovals text and added an Ethics disclosure; added a Source section.
+
 1.0.3	2026-12-20
   - 2026-12-25 NEMAR admin edit: removed sourcedata/ (original source files); no recording, channel or event file changed.
   - Unpacked sourcedata/dataset/ BrainVision files in place, removing the outer dataset.zip wrapper and duplicate companionless header s5b7(1).vhdr; scrubbed recording timestamps and overflow log text from sourcedata headers/markers; renamed sourcedata/sourcedata_provenance.json to sourcedata/manifest.json with a placeholder cache path; corrected README and code/Yagan2023.metadata.yaml recording format to EDF; reconciled DatasetType to raw; stated CC-BY-4.0 with the official LICENSE; removed broken and duplicate README prose; and documented the complete directory layout and recording parameters (18 subjects, 18 sessions, 180 EDF recordings, 32 channels, 1000 Hz).

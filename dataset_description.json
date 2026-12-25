@@ -1,5 +1,5 @@
 {
-  "Version": "1.0.3",
+  "Version": "1.0.4",
   "Name": "A New Benchmark Dataset Towards Ubiquitous P300 ERP-based BCI Applications",
   "BIDSVersion": "1.9.0",
   "HEDVersion": "8.4.0",
@@ -39,8 +39,5 @@
       "Version": "1"
     }
   ],
-  "PublicationYear": 2023,
-  "EthicsApprovals": [
-    "Human-subject EEG recordings were collected at Sabancı University (Faculty of Engineering and Natural Sciences) with informed consent from all 18 healthy adult volunteers, as reported in Yağan et al. (2023, Digital Signal Processing, DOI 10.1016/j.dsp.2023.103950) and publicly released under CC-BY-4.0 on Mendeley Data (DOI 10.17632/vyczny2r4w.1). No new human-subject data were collected for this BIDS reorganization."
-  ]
+  "PublicationYear": 2023
 }

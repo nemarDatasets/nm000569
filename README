@@ -1,7 +1,5 @@
 # A New Benchmark Dataset Towards Ubiquitous P300 ERP-based BCI Applications
 
-The original source files (sourcedata/) are not part of this NEMAR copy: they were removed on 2026-12-25. Statements below about sourcedata/ describe earlier versions.
-
 Yagan2023
 =========
 
@@ -17,7 +15,7 @@ P300 speller EEG dataset from Yağan et al. (2023), organized in BIDS format.
 - Runs: 10 per session (`run-0` through `run-9`)
 - Primary recordings: 180 EDF EEG recordings
 - File format: EDF (`edf`) for the BIDS recordings
-- Source format: BrainVision files in `sourcedata/dataset/`
+- Source format: BrainVision files of the Mendeley Data record (not included here)
 - Events: Target=2, NonTarget=1
 - Trial interval: [-0.2, 1.0] s
 
@@ -36,7 +34,7 @@ Subjects focused on a target character in a 5x8 grid while rows and columns were
 
 ## Data state and preprocessing
 
-The 180 BIDS `.edf` files contain raw, unfiltered EEG converted from the original BrainVision recordings in `sourcedata/dataset/`. `SoftwareFilters` is `n/a`; no preprocessing was applied to the primary recordings. Automated QC derivatives are in `derivatives/neuralreport/`.
+The 180 BIDS `.edf` files contain raw, unfiltered EEG converted from the original BrainVision recordings of the source record (not included here). `SoftwareFilters` is `n/a`; no preprocessing was applied to the primary recordings. Automated QC derivatives are in `derivatives/neuralreport/`.
 
 ## File inventory
 
@@ -48,7 +46,7 @@ The disk inventory and `derivatives/neuralreport/summary.json` report:
 - 180 `*_events.tsv`, 180 `*_events.json`, and 180 `*_channels.tsv` files
 - 18 `*_electrodes.tsv`, 18 `*_coordsystem.json`, and 18 `sub-*/ses-0/sub-*_ses-0_scans.tsv` files
 
-The `sourcedata/` directory contains 541 files total: `manifest.json` plus 540 source files, consisting of 180 BrainVision `.eeg`/`.vhdr`/`.vmrk` triplets in `sourcedata/dataset/`.
+Original source files are not part of this NEMAR copy (no `sourcedata/` directory).
 
 ## Participants
 
@@ -78,11 +76,6 @@ derivatives/neuralreport/
 ├── dataset_description.json
 ├── report.html
 └── summary.json
-sourcedata/
-├── manifest.json
-└── dataset/
-    ├── Subject_1/ .. Subject_18/
-    └── each subject contains BrainVision .eeg/.vhdr/.vmrk triplets (180 triplets total)
 sub-1/ .. sub-18/
 └── ses-0/
     ├── eeg/
@@ -95,7 +88,15 @@ sub-1/ .. sub-18/
 - Investigators: Mehmet Yağan, Serkan Musellim, Suayb S. Arslan, Tuna Çakar, Nihan Alp, Huseyin Ozkan.
 - Institution: Sabancı University, Faculty of Engineering and Natural Sciences.
 - Source repository: Mendeley Data, DOI [10.17632/vyczny2r4w.1](https://doi.org/10.17632/vyczny2r4w.1).
-- Ethics: Human-subject EEG recordings were collected at Sabancı University with informed consent from all 18 healthy adult volunteers, as reported in Yağan et al. (2023, Digital Signal Processing, DOI 10.1016/j.dsp.2023.103950). No new human-subject data were collected for this BIDS reorganization.
+- Ethics: see the Ethics section.
+
+## Ethics
+
+Yağan et al. (2023) is cited as reporting informed consent from the participants. No verbatim ethics committee or IRB approval statement was verified for this study, so `EthicsApprovals` is omitted.
+
+## Source
+
+Mendeley Data, version 1: https://data.mendeley.com/datasets/vyczny2r4w/1 (DOI 10.17632/vyczny2r4w.1), CC BY 4.0.
 
 ## References
 
