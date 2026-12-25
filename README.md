@@ -19,3 +19,7 @@ Each EDF has a recording sidecar, channel table and event table. The event sidec
 Yağan et al. (2023), [A new benchmark dataset for P300 ERP-based BCI applications](https://doi.org/10.1016/j.dsp.2023.103950)
 
 > Our experimentation set-up and data acquisition processes are approved by the Research Ethics Committee of Sabanci University, Istanbul, Turkey.
+
+## Directory layout
+
+The root contains participant tables and dataset metadata. Each `sub-*/ses-0/eeg/` directory contains the EDF runs and accompanying sidecars. Quality reports are under `derivatives/neuralreport/`.

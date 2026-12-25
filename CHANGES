@@ -1,3 +1,6 @@
+1.0.6	2026-12-25
+	- Aligned catalog creators with the dataset record and documented the directory layout.
+
 1.0.5	2026-12-25
 	- Quoted the study approval, documented FCz as the recording reference, and aligned the dataset citation with Mendeley Data version 1.
 
