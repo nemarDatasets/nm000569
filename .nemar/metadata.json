@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "A New Benchmark Dataset Towards Ubiquitous P300 ERP-based BCI Applications",
-  "description": "A benchmark P300 speller EEG dataset recorded from 18 healthy adult volunteers using a row-column paradigm on a 5x8 character grid. Each participant completed 10 blocks of copy-spelling (160 characters) while 32-channel EEG was recorded at 1000 Hz, with Target and NonTarget events annotated using HED. The dataset supports development and benchmarking of ERP-based brain-computer interface (BCI) classification methods.",
-  "methods_description": "32-channel EEG was recorded with a BrainProducts actiCHamp amplifier at 1000 Hz (10-20 montage, 50 Hz line frequency). Participants performed an offline visual P300 speller copy-spelling task in which rows and columns of a 5x8 grid were intensified in random order, with no online feedback. Data were organized in 10 runs per subject and converted from BrainVision to EDF in BIDS without filtering.",
+  "description": "A benchmark EEG dataset for P300 event-related potential (ERP) brain-computer interface research. Thirty-two-channel EEG was recorded at 1000 Hz from 18 healthy adults performing an offline, row-column copy-spelling task on a 5x8 character grid. Each participant completed 10 runs of 160 characters in total, with Target and NonTarget intensification events annotated with HED. The data are provided in BIDS format.",
+  "methods_description": "EEG was recorded with a BrainProducts actiCHamp amplifier using 32 channels (10-20 montage) at 1000 Hz. Participants attended to a target character in a 5x8 grid while rows and columns were intensified in random order, with no online feedback. The raw, unfiltered BrainVision recordings were converted to EDF.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -85,5 +85,5 @@
     ".yaml",
     ".yml"
   ],
-  "source_hash": "b898440cbfa53d8f48f5d6237296c4dd55715138bea2ef1fe692c1385aeac6d9"
+  "source_hash": "673465db65d9e4f8b87ee607dfd22eea778ec87489fa12169404cc7c0bed0417"
 }
