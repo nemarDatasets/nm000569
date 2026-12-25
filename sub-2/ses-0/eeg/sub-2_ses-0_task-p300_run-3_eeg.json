@@ -6,7 +6,7 @@
     "SoftwareFilters": "n/a",
     "RecordingDuration": 347.999,
     "RecordingType": "continuous",
-    "EEGReference": "n/a",
+    "EEGReference": "FCz",
     "EEGGround": "n/a",
     "EEGPlacementScheme": "10-20 system",
     "EEGChannelCount": 32,
