@@ -4,7 +4,7 @@
 		"Units": "s"
 	},
 	"duration": {
-		"Description": "Duration of the event in seconds from onset. Must be zero, positive, or 'n/a' if unavailable. A zero value indicates an impulse event. ",
+		"Description": "Length of the analysis window assigned to the event during conversion (1.2 s, shortened where the recording ends sooner). This is not the flash duration, which the paper reports as 66 2/3 ms.",
 		"Units": "s"
 	},
 	"sample": {

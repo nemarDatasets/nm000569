@@ -1,3 +1,8 @@
+1.0.7	2026-12-26
+	- Explained that event durations are analysis windows, not flash lengths, in the README and event sidecars.
+	- Documented the four shortened or affected recordings and the three participants excluded by the depositors.
+	- Set participant health status to n/a because neither the deposit nor the paper states it.
+
 1.0.6	2026-12-25
 	- Aligned catalog creators with the dataset record and documented the directory layout.
 

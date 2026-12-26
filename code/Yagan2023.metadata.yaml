@@ -55,7 +55,7 @@ cross_validation:
   evaluation_type:
   - within_session
 data_structure:
-  n_trials: 160 characters per subject (10 blocks x 16 characters, with documented exceptions for s5b6, s9b4, s17b10)
+  n_trials: 160 characters per subject (10 blocks x 16 characters, with documented exceptions for s5b6, s9b4, s16b6, s17b10)
   trials_context: Each character involves repeated intensifications of all 13 rows/columns; 2 of the 13 intensifications per
     sequence contain the target character.
 documentation:
@@ -103,7 +103,7 @@ paradigm_specific:
   detected_paradigm: p300
   n_targets: 160
 participants:
-  health_status: healthy
+  health_status: n/a
   n_subjects: 18
   species: homo sapiens
 preprocessing:
@@ -114,6 +114,6 @@ tags:
   modality:
   - visual
   pathology:
-  - healthy
+  - n/a
   type:
   - erp
