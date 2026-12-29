@@ -1,3 +1,5 @@
+[![DOI](https://img.shields.io/badge/DOI-10.82901%2Fnemar.nm000569-blue)](https://doi.org/10.82901/nemar.nm000569)
+
 # A New Benchmark Dataset Towards Ubiquitous P300 ERP-based BCI Applications
 
 This BIDS dataset contains 180 raw EEG recordings from 18 participants performing a visual P300 speller task. Each participant completed one session with 10 blocks, giving 18 sessions in total.
