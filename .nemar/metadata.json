@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "A New Benchmark Dataset Towards Ubiquitous P300 ERP-based BCI Applications",
-  "description": "A BIDS-formatted benchmark EEG dataset for P300 event-related potential brain-computer interfaces, containing 180 recordings from 18 participants performing a visual row-column P300 speller task. Thirty-two EEG channels were recorded at 1000 Hz while participants copy-spelled characters on a 5 x 8 matrix. Target and non-target flash events are annotated with HED tags.",
-  "methods_description": "EEG was recorded from 32 channels at 1000 Hz with a Brain Products amplifier, using FCz as reference. Participants copy-spelled characters on a 5 x 8 speller matrix across ten blocks, with each flash intensifying a row or column (66 2/3 ms flashes separated by 33 1/3 ms). Events are labelled Target or NonTarget and carry 1.2 s analysis windows.",
+  "description": "This dataset contains 180 raw EEG recordings from 18 participants performing a visual P300 speller task using a row-column paradigm on a 5 × 8 character matrix. Each participant completed one session of 10 blocks of copy spelling. It serves as a benchmark for ubiquitous P300 ERP-based brain-computer interface (BCI) applications.",
+  "methods_description": "32-channel EEG was recorded at 1000 Hz with a Brain Products amplifier and FCz as reference. Participants copy-spelled characters on a 5 × 8 matrix in which rows and columns were intensified (66 2/3 ms flashes separated by 33 1/3 ms). Events are labelled Target or NonTarget, and the data are converted to BIDS in EDF format with HED annotations.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -20,10 +20,7 @@
       "term": "event-related potentials"
     },
     {
-      "term": "Brain-Computer Interfaces",
-      "subject_scheme": "MeSH",
-      "scheme_uri": "https://id.nlm.nih.gov/mesh/",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D062207"
+      "term": "brain-computer interface"
     },
     {
       "term": "P300 speller"
@@ -60,7 +57,7 @@
     "eeg"
   ],
   "sizes": [
-    "8.94 GB (182 files)"
+    "4.16 GB (181 files)"
   ],
   "formats": [
     ".edf",
@@ -71,5 +68,5 @@
     ".yaml",
     ".yml"
   ],
-  "source_hash": "f13541941e4f0fb9440c367c627a2266d0f89bca9ea47480a66e52b5a8fe665b"
+  "source_hash": "2860ad615254925d267621e599bcb86906190843815781e870ea04d26591c12f"
 }
